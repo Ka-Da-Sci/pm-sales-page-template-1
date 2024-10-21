@@ -1,0 +1,2757 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link
+      rel="icon"
+      href="./assets/images/logo-without-name.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kodchasan:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/iconify/2.0.0/iconify.min.js"
+      integrity="sha512-lYMiwcB608+RcqJmP93CMe7b4i9G9QK1RbixsNu4PzMRJMsqr/bUrkXUuFzCNsRUo3IXNUr5hz98lINURv5CNA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!-- <link rel="stylesheet" href="./build-styles.css"> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <style></style>
+  <body>
+    <section
+      id="header"
+      class="z-20 bg-[#ffffff] fixed inset-x-0"
+    >
+      <div
+        class="header container mx-auto flex flex-row gap-10 items-center justify-between h-[76px] px-[5%] py-0"
+      >
+        <a href="./index.html" class="logo-brand-name flex items-center">
+          <img
+            class="w-5 h-[14.15px] sm:w-[35px] sm:h-[24.77px]"
+            src="./assets/images/logo-without-name.svg"
+            alt="logo"
+          />
+        </a>
+
+        <a
+          onclick="adjustScreen(event)"
+          class="bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [box-shadow:4px_4px_0px_0px_#00000040] w-full max-w-max capitalize rounded-full px-5 py-1 text-[#FFFFFF] font-['Mulish'] antialiased text-xs sm:text-sm font-bold leading-normal text-center sm:text-left"
+          href="./index.html#buy-now"
+          >buy now</a
+        >
+      </div>
+    </section>
+
+    <section id="hero">
+      <div
+        class="hero container mx-auto px-[3%] py-32 pb-2 sm:pt-36 sm:pb-14 sm:px-[5%] flex gap-5 flex-col justify-center items-center"
+      >
+        <div
+          class="flex justify-center w-full h-full max-h-[35.5px] max-w-[50px] md:max-h-[56.8px] md:max-w-[80px] 2xl:max-h-[71px] 2xl:max-w-[100px]"
+        >
+          <img
+            class="w-full h-auto max-w-full max-h-full"
+            src="./assets/images/logo-hero-img.png"
+            alt="payment-gateways"
+          />
+        </div>
+        <div class="hero-top flex gap-4 flex-col items-center">
+          <p
+            class="border-2 border-solid border-[#E1C05D] bg-[#EBC43A1C] uppercase py-2 px-4 rounded-2xl text-[#000000] text-center font-['Kodchasan'] antialiased font-semibold text-base"
+          >
+            ready to get the feel of our product to earn you millions?
+          </p>
+          <h1
+            class="w-full max-w-full antialiased text-center font-['League_Spartan'] text-sm sm:text-base lg:text-xl xl:text-2xl font-medium text-[#000000]"
+          >
+            Lorem ipsum dolor sit amet consectetur. Aliquet sit sed augue sit
+            pellentesque elit.
+          </h1>
+          <p
+            class="p-2 w-full max-w-[800px] [@media_(max-width:400px)]:max-w-[90%] font-[Sora] font-light text-center text-sm rounded-lg antialiased"
+          >
+            Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
+            vulputate nisl eu. Vestibulum odio maecenas bibendum aliquam ut
+            pulvinar.
+          </p>
+        </div>
+
+        <div
+          class="w-full hero-mid flex flex-wrap-reverse gap-2 items-center justify-center"
+        >
+          <div class="w-full max-w-[650px] flex flex-col gap-6 items-center">
+            <iframe
+              class="w-full h-full rounded-xl aspect-video bg-[url('./assets/images/hero-video-bg.png')] bg-cover bg-no-repeat"
+              src="https://www.youtube.com/embed/QsY8fnvMn6c"
+              title="Introducing the Roland AeroCaster Livestreaming System"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            >
+            </iframe>
+
+            <p
+              class="capitalize p-2 w-full max-w-full[@media_(max-width:400px)]:max-w-[90%] font-[Mulish] font-bold border-2 border-dashed border-yellow-700 text-center text-sm rounded-lg antialiased"
+            >
+              Lorem ipsum dolor sit amet consectetur. Massa in arcu leo velit
+              vulputate nisl eu. Vestibulum odio maecenas bibendum aliquam ut
+              pulvinar.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#FFFFFF]">
+      <div
+        class="p-10 rounded-xl container mx-auto flex justify-center gap-6 flex-col items-center"
+      >
+        <div
+          class="w-full flex gap-6 flex-col-reverse items-center justify-between"
+        >
+          <ul
+            class="flex flex-col sm:grid grid-cols-2 gap-x-6 lg:gap-x-14 gap-y-4 w-full"
+          >
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Let AI Build Any Website Of Your Choice, E-com sites, Landing
+                Pages And Sales Pages In Any Niche Or Category in less than 60
+                seconds
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                User-friendly drag-and-drop editor that gives you full creative
+                control
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Create multiple profit-converting websites in any category or
+                niche.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                100+ gorgeous templates for any industry to choose from.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Create multiple profit-converting websites in any category or
+                niche.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                One-time payment Warranty - no hidden charges
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Create multiple profit-converting websites in any category or
+                niche.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                100+ gorgeous templates for any industry to choose from.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Create multiple profit-converting websites in any category or
+                niche.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Built-in SEO Tools to help rank your web pages.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Create multiple profit-converting websites in any category or
+                niche.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Drive Sales 24/7
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                User-friendly drag-and-drop editor that gives you full creative
+                control
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                100+ gorgeous templates for any industry to choose from.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                100+ gorgeous templates for any industry to choose from.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                SSL encryption to secure your site.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                One-time payment Warranty - no hidden charges
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Built-in SEO Tools to help rank your web pages.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Built-in SEO Tools to help rank your web pages.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                User-friendly drag-and-drop editor that gives you full creative
+                control
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Access to a library of well-structured tutorials to help you set
+                up your website in 10 seconds.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Access to a library of well-structured tutorials to help you set
+                up your website in 10 seconds.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                SSL encryption to secure your site.
+              </p>
+            </li>
+            <li class="flex gap-2 items-start">
+              <span class="h-full w-full pt-1 max-w-4 max-h-4"
+                ><img
+                  class="w-auto h-auto max-h-full max-w-full"
+                  src="./assets/images/list-style-img.svg"
+                  alt="list-icon"
+              /></span>
+              <p
+                class="font-['Mulish'] text-left text-sm font-normal text-[#000000] antialiased"
+              >
+                Access to a library of well-structured tutorials to help you set
+                up your website in 10 seconds.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container mx-auto py-4 sm:py-8 px-[3%] sm:px-[5%]">
+        <div class="header-bottom flex flex-col gap-[5px] items-center w-full">
+          <h1
+            class="text-[#000000] text-['Poppins'] text-xs font-bold text-center"
+          >
+            Get Instant Access Now!!!
+          </h1>
+          <h2
+            class="line-through text-[#000000] text-['Poppins'] text-sm md:text-base font-bold text-center"
+          >
+            Regular Price: $17
+          </h2>
+
+          <div
+            class="bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] w-full max-w-[400px] rounded-full"
+          >
+            <a
+              href="./error404.html"
+              class="flex flex-col items-center gap-1 p-2 w-full"
+            >
+              <p
+                class="antialiased px-2 capitalize font-[Poppins] text-sm md:text-base font-black text-center text-[#FFFFFF]"
+              >
+                Click Here Now to Get Started
+              </p>
+              <p
+                class="antialiased px-2 capitalize font-[Poppins] text-center text-xs md:text-sm font-medium text-[#FFFFFF]"
+              >
+                <span class="uppercase">hurry!</span> This offer expires soon.
+              </p>
+            </a>
+          </div>
+          <div
+            class="pt-4 flex flex-col [@media_(min-width:350px)]:flex-col-reverse gap-1 items-center justify-center h-full w-full"
+          >
+            <span
+              class="w-full max-w-[200px] max-h-[46.71px] flex justify-center"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-full"
+                src="./assets/images/payment-gateways.png"
+                alt="payment-gateways"
+              />
+            </span>
+            <span
+              class="flex flex-col [@media_(min-width:350px)]:flex-row gap-1 items-center justify-center"
+            >
+              <p
+                class="capitalize antialiased text-[#787878] font-light text-center text-[10px] sm:text-xs font-['Poppins']"
+              >
+                Powered by WarriorPlus.com
+              </p>
+            </span>
+          </div>
+        </div>
+
+        <div
+          id="countdown-timer"
+          class="countdown-timer flex gap-8 justify-center items-center"
+        >
+          <div
+            id="days-hours-count"
+            class="flex gap-2 justify-center items-center"
+          >
+            <span class="leading-none flex flex-col items-center">
+              <p
+                id="days-left"
+                class="days-left antialiased text-[#000000] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+              >
+                0
+              </p>
+              <br />
+              <p
+                class="capitalize font-[Poppins] font-normal text-sm antialiased text-[#000000]"
+              >
+                Days
+              </p>
+            </span>
+
+            <p
+              class="capitalize font-['Inter'] font-semibold text-xl antialiased text-[#000000]"
+            >
+              :
+            </p>
+
+            <span class="leading-none flex flex-col items-center">
+              <p
+                id="hours-left"
+                class="hours-left antialiased text-[#000000] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+              >
+                0
+              </p>
+              <br />
+              <p
+                class="capitalizee font-[Poppins] font-normal text-sm antialiased text-[#000000]"
+              >
+                Hours
+              </p>
+            </span>
+          </div>
+
+          <div
+            id="mins-secs-count"
+            class="flex gap-2 justify-center items-center"
+          >
+            <span class="leading-none flex flex-col items-center">
+              <p
+                id="mins-left"
+                class="mins-left antialiased text-[#000000] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+              >
+                0
+              </p>
+              <br />
+              <p
+                class="capitalize font-[Poppins] font-normal text-sm antialiased text-[#000000]"
+              >
+                Mins
+              </p>
+            </span>
+
+            <p
+              class="capitalize font-['Inter'] font-semibold text-xl antialiased text-[#000000]"
+            >
+              :
+            </p>
+
+            <span class="leading-none flex flex-col items-center">
+              <p
+                id="secs-left"
+                class="secs-left antialiased text-[#000000] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+              >
+                0
+              </p>
+              <br />
+              <p
+                class="capitalize font-[Poppins] font-normal text-sm antialiased text-[#000000]"
+              >
+                Secs
+              </p>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#121212] pt-5">
+      <div
+        class="py-5 sm:py-8 px-[3%] sm:px-[5%] rounded-xl container mx-auto flex justify-center items-center gap-6 flex-col"
+      >
+        <div class="flex flex-col items-center gap-2">
+          <h2
+            class="font-['Bai_Jamjuree'] capitalize text-[#FFFFFF] font-semibold antialiased text-center text-base md:text-xl lg:text-2xl xl:text-3xl"
+          >
+            You’re Just 3 Clicks Away
+          </h2>
+          <h3
+            class="font-['Bai_Jamjuree'] text-[#FFFFFF] font-semibold antialiased text-center text-sm md:text-base lg:text-xl"
+          >
+            Lorem ipsum dolor sit amet consectetur.
+          </h3>
+          <p
+            class="font-['Bai_Jamjuree'] text-[#F2C94C] font-semibold antialiased text-center text-xs md:text-sm lg:text-base"
+          >
+            It’s easy peasy!
+          </p>
+        </div>
+
+        <div
+          class="w-full h-full flex flex-col md:flex-row gap-8 justify-center items-center"
+        >
+          <div
+            class="relative w-full h-full max-w-[500px] flex flex-col [@media_(min-width:500px)]:flex-row justify-center items-center gap-8"
+          >
+            <div
+              class="z-10 w-full h-full aspect-square max-h-32 max-w-32 sm:max-h-52 sm:max-w-52 bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] border-[8px] border-yellow-700 [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+            >
+              <div
+                class="flex justify-center aspect-square items-center w-full h-full max-h-48 max-w-48 bg-white border-8 border-solid [border-image-source:linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+              >
+                <p class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-center text-[#ed5002] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >Step</span
+                  >
+                  <span
+                    class="text-center text-[#000000] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >01</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute hidden [@media_(min-width:500px)]:block w-full max-w-[50%] left-1/4 h-0 border-2 border-solid border-[#F2C94C]"
+            ></div>
+
+            <div
+              class="z-10 p-5 flex flex-col justify-center aspect-square items-center w-full h-full max-h-28 max-w-56 rounded-2xl bg-[#252525] border-2 border-solid border-[#F2C94C]"
+            >
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center text-[#FFF000] font-semibold text-base"
+              >
+                Step 1: Get Access
+              </p>
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center hyphens-auto text-white font-normal text-sm"
+              >
+                Lorem ipsum dolor sit amet consectetur.
+              </p>
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-white font-semibold text-sm md:text-base"
+            >
+              Step 1: Login
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-white font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Euismod bibendum sit
+              posuere dictum leo habitant maecenas. A feugiat mauris eget
+              faucibus enim morbi. At amet enim purus dolor sed purus integer
+              diam. Pellentesque morbi diam aliquam ac proin ut egestas.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="w-full h-full flex flex-col md:flex-row-reverse gap-8 justify-center items-center"
+        >
+          <div
+            class="relative w-full h-full max-w-[500px] flex flex-col [@media_(min-width:500px)]:flex-row-reverse justify-center items-center gap-8"
+          >
+            <div
+              class="z-10 w-full h-full aspect-square max-h-32 max-w-32 sm:max-h-52 sm:max-w-52 bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] border-[8px] border-yellow-700 [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+            >
+              <div
+                class="flex justify-center aspect-square items-center w-full h-full max-h-48 max-w-48 bg-white border-8 border-solid [border-image-source:linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+              >
+                <p class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-center text-[#ed5002] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >Step</span
+                  >
+                  <span
+                    class="text-center text-[#000000] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >02</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute hidden [@media_(min-width:500px)]:block w-full max-w-[50%] left-1/4 h-0 border-2 border-solid border-[#F2C94C]"
+            ></div>
+
+            <div
+              class="z-10 p-5 flex flex-col justify-center aspect-square items-center w-full h-full max-h-28 max-w-56 rounded-2xl bg-[#252525] border-2 border-solid border-[#F2C94C]"
+            >
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center text-[#FFF000] font-semibold text-base"
+              >
+                Step 2: Get Access
+              </p>
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center hyphens-auto text-white font-normal text-sm"
+              >
+                Lorem ipsum dolor sit amet consectetur.
+              </p>
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-white font-semibold text-sm md:text-base"
+            >
+              Step 2: Login
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-white font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Euismod bibendum sit
+              posuere dictum leo habitant maecenas. A feugiat mauris eget
+              faucibus enim morbi. At amet enim purus dolor sed purus integer
+              diam. Pellentesque morbi diam aliquam ac proin ut egestas.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="w-full h-full flex flex-col md:flex-row gap-8 justify-center items-center"
+        >
+          <div
+            class="relative w-full h-full max-w-[500px] flex flex-col [@media_(min-width:500px)]:flex-row justify-center items-center gap-8"
+          >
+            <div
+              class="z-10 w-full h-full aspect-square max-h-32 max-w-32 sm:max-h-52 sm:max-w-52 bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] border-[8px] border-yellow-700 [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+            >
+              <div
+                class="flex justify-center aspect-square items-center w-full h-full max-h-48 max-w-48 bg-white border-8 border-solid [border-image-source:linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+              >
+                <p class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-center text-[#ed5002] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >Step</span
+                  >
+                  <span
+                    class="text-center text-[#000000] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >03</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute hidden [@media_(min-width:500px)]:block w-full max-w-[50%] left-1/4 h-0 border-2 border-solid border-[#F2C94C]"
+            ></div>
+
+            <div
+              class="z-10 p-5 flex flex-col justify-center aspect-square items-center w-full h-full max-h-28 max-w-56 rounded-2xl bg-[#252525] border-2 border-solid border-[#F2C94C]"
+            >
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center text-[#FFF000] font-semibold text-base"
+              >
+                Step 3: Get Access
+              </p>
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center hyphens-auto text-white font-normal text-sm"
+              >
+                Lorem ipsum dolor sit amet consectetur.
+              </p>
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-white font-semibold text-sm md:text-base"
+            >
+              Step 3: Login
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-white font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Euismod bibendum sit
+              posuere dictum leo habitant maecenas. A feugiat mauris eget
+              faucibus enim morbi. At amet enim purus dolor sed purus integer
+              diam. Pellentesque morbi diam aliquam ac proin ut egestas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="before:bg-[url('./assets/images/demo-bg.jpg')] before:bg-no-repeat before:absolute before:-z-10 before:content-[''] relative bg-opacity-85 bg-[linear-gradient(0deg,_rgba(0,_0,_0,_0.73),_rgba(0,_0,_0,_0.73))] before:bg-cover before:bg-center before:bg-opacity-100 before:inset-0"
+    >
+      <div
+        class="container mx-auto py-4 sm:py-8 px-[3%] sm:px-[5%] max-w-[900px] flex flex-col gap-2 items-center"
+      >
+        <h2
+          class="capitalize p-2 w-max border-b-4 border-solid border-[#F2C94C] max-w-[480px] [@media_(max-width:500px)]:max-w-[90%] font-['Bai_Jamjuree'] font-black text-center text-[#FFFFFF] text-sm sm:text-base md:text-lg lg:text-xl antialiased"
+        >
+          DEMO: Watch To Be Amazed
+        </h2>
+
+        <iframe
+          class="w-full h-full mt-4 aspect-video bg-[url('./assets/images/header-video-bg-img-1.png')] bg-cover bg-no-repeat rounded-xl"
+          src="https://www.youtube.com/embed/QsY8fnvMn6c"
+          title="Introducing the Roland AeroCaster Livestreaming System"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <section class="bg-[#FAFCFE]">
+      <div
+        class="container mx-auto relative py-4 sm:py-8 px-[3%] sm:px-[5%] max-w-[1200px] flex flex-col gap-2 items-center"
+      >
+        <div
+          class="w-full flex flex-col md:flex-row gap-8 justify-center items-center"
+        >
+          <div
+            class="flex justify-center w-full h-full max-h-[700px] max-w-[700px]"
+          >
+            <img
+              class="w-full h-auto max-w-full max-h-full"
+              src="./assets/images/masked.png"
+              alt="payment-gateways"
+            />
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-[#1E1E1E] font-bold text-sm md:text-base"
+            >
+              Don’t miss this amazing Product!
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-[#1E1E1E] font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+              egestas. Ridiculus sed etiam consequat sagittis sit et neque. Id
+              vel commodo erat euismod sit tincidunt sit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="testimonials"
+      class="py-8 md:py-10 lg:py-12 before:bg-[url('./assets/images/testimonials-bg.png')] before:bg-no-repeat before:absolute before:-z-10 before:content-[''] relative bg-opacity-100 filter grayscale-0 bg-yellow-500 before:bg-cover before:bg-center before:bg-opacity-100 before:inset-0"
+    >
+      <div
+        class="testimonials container mx-auto my-0 flex flex-col items-center gap-8"
+      >
+        <h2
+          class="antialiased font-['Space_Grotesk'] w-full max-w-[400px] sm:max-w-[500px] text-2xl font-bold capitalize text-center text-[rgba(0,0,0,1)]"
+        >
+          Lorem ipsum dolor sit amet consectetur.
+        </h2>
+        <div
+          class="testimonials-track px-[5%] flex flex-wrap gap-3 items-center justify-evenly w-full max-w-[1241px] h-auto py-6"
+        >
+          <div
+            class="testimonial flex flex-col p-2 gap-8 items-center w-full max-w-[322.66px] min-w-[200px] sm:min-w-[300px] h-auto rounded-[6.78px] border border-solid border-[#33333366] bg-[#0000008A]"
+          >
+            <div
+              class="testimonial-text-div flex flex-col w-full max-w-[276.13px] gap-2"
+            >
+              <p
+                class="antialiased font-['Space_Grotesk'] text-[0.68rem] font-normal leading-normal text-left text-[#FFFFFF]"
+              >
+                CEO, NoonBrew
+              </p>
+              <p
+                class="font-['Mulish'] antialiased text-xs font-semibold leading-normal text-left text-[#FFFFFF]"
+              >
+                They are able to help a startup like mine scale and are very
+                responsive to all of our unique needs.
+              </p>
+            </div>
+            <div
+              class="reviewerDiv self-start flex gap-2 items-center w-full max-w-full h-auto rounded-[6.78px]"
+            >
+              <div
+                class="reviewer-photo-wrapper w-full h-full max-w-10 max-h-10 overflow-hidden rounded-full [aspect-ratio:1/1] flex justify-center"
+              >
+                <img
+                  class="w-auto h-auto max-w-full max-h-full"
+                  src="./assets/images/gilbert-dp.svg"
+                />
+              </div>
+
+              <div class="flex flex-col gap-2 items-center">
+                <span class="flex flex-col gap-1">
+                  <p
+                    class="font-['Mulish'] antialiased text-xs font-semibold leading-normal text-left text-[#FFFFFF]"
+                  >
+                    Gilbert Harbert
+                  </p>
+                </span>
+
+                <div
+                  class="star-ratings flex justify-center items-center"
+                  id="star-ratings"
+                >
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="testimonial flex flex-col p-2 gap-8 items-center w-full max-w-[322.66px] min-w-[200px] sm:min-w-[300px] h-auto rounded-[6.78px] border border-solid border-[#33333366] bg-[#0000008A]"
+          >
+            <div
+              class="testimonial-text-div flex flex-col w-full max-w-[276.13px] gap-2"
+            >
+              <p
+                class="antialiased font-['Space_Grotesk'] text-[0.68rem] font-normal leading-normal text-left text-[#FFFFFF]"
+              >
+                Marketing & Office Coordinator
+              </p>
+              <p
+                class="font-['Mulish'] antialiased text-xs font-semibold leading-normal text-left text-[#FFFFFF]"
+              >
+                Division of Labor's creative ideas were great, and working with
+                their team was truly easy they were very responsive.
+              </p>
+            </div>
+            <div
+              class="reviewerDiv self-start flex gap-2 items-center w-full max-w-full h-auto rounded-[6.78px]"
+            >
+              <div
+                class="reviewer-photo-wrapper w-full h-full max-w-10 max-h-10 overflow-hidden rounded-full [aspect-ratio:1/1] flex justify-center"
+              >
+                <img
+                  class="w-auto h-auto max-w-full max-h-full"
+                  src="./assets/images/vincent-dp.svg"
+                />
+              </div>
+
+              <div class="flex flex-col gap-2 items-center">
+                <span class="flex flex-col gap-1">
+                  <p
+                    class="font-['Mulish'] antialiased text-xs font-semibold leading-normal text-left text-[#FFFFFF]"
+                  >
+                    Vincent McSabbu
+                  </p>
+                </span>
+
+                <div
+                  class="star-ratings flex justify-center items-center"
+                  id="star-ratings"
+                >
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="testimonial flex flex-col p-2 gap-8 items-center w-full max-w-[322.66px] min-w-[200px] sm:min-w-[300px] h-auto rounded-[6.78px] border border-solid border-[#33333366] bg-[#0000008A]"
+          >
+            <div
+              class="testimonial-text-div flex flex-col w-full max-w-[276.13px] gap-2"
+            >
+              <p
+                class="antialiased font-['Space_Grotesk'] text-[0.68rem] font-normal leading-normal text-left text-[#FFFFFF]"
+              >
+                Owner, Beards of Men
+              </p>
+              <p
+                class="font-['Mulish'] antialiased text-xs font-semibold leading-normal text-left text-[#FFFFFF]"
+              >
+                We were blown away when we saw Mixland. The combination of
+                social, email, knowledge base, mobile, ets.
+              </p>
+            </div>
+            <div
+              class="reviewerDiv self-start flex gap-2 items-center w-full max-w-full h-auto rounded-[6.78px]"
+            >
+              <div
+                class="reviewer-photo-wrapper w-full h-full max-w-10 max-h-10 overflow-hidden rounded-full [aspect-ratio:1/1] flex justify-center"
+              >
+                <img
+                  class="w-auto h-auto max-w-full max-h-full"
+                  src="./assets/images/robert-dp.svg"
+                />
+              </div>
+
+              <div class="flex flex-col gap-2 items-center">
+                <span class="flex flex-col gap-1">
+                  <p
+                    class="font-['Mulish'] antialiased text-xs font-semibold leading-normal text-left text-[#FFFFFF]"
+                  >
+                    Robert Hart
+                  </p>
+                </span>
+
+                <div
+                  class="star-ratings flex justify-center items-center"
+                  id="star-ratings"
+                >
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                  <span
+                    class="bg-[#F59E0B] w-4 h-4 [clip-path:polygon(_42.81%_7.169%,42.81%_7.169%,43.541%_5.556%,44.571%_4.302%,45.825%_3.405%,47.229%_2.868%,48.707%_2.688%,50.186%_2.868%,51.589%_3.405%,52.843%_4.302%,53.874%_5.556%,54.605%_7.169%,61.237%_28.516%,61.237%_28.516%,61.532%_29.29%,61.911%_30.008%,62.369%_30.662%,62.898%_31.247%,63.49%_31.758%,64.137%_32.189%,64.833%_32.533%,65.569%_32.787%,66.339%_32.943%,67.134%_32.996%,88.597%_32.996%,88.597%_32.996%,90.29%_33.225%,91.75%_33.862%,92.952%_34.832%,93.875%_36.062%,94.495%_37.477%,94.789%_39.003%,94.734%_40.565%,94.306%_42.089%,93.483%_43.502%,92.242%_44.727%,74.878%_57.92%,74.878%_57.92%,74.265%_58.452%,73.73%_59.052%,73.276%_59.709%,72.907%_60.416%,72.626%_61.162%,72.434%_61.939%,72.336%_62.738%,72.333%_63.549%,72.429%_64.362%,72.626%_65.17%,79.258%_86.516%,79.258%_86.516%,79.573%_88.271%,79.445%_89.919%,78.934%_91.415%,78.101%_92.713%,77.006%_93.766%,75.709%_94.53%,74.271%_94.958%,72.753%_95.004%,71.214%_94.622%,69.716%_93.766%,52.352%_80.574%,52.352%_80.574%,51.679%_80.128%,50.968%_79.781%,50.23%_79.533%,49.473%_79.385%,48.707%_79.335%,47.941%_79.385%,47.185%_79.533%,46.446%_79.781%,45.736%_80.128%,45.062%_80.574%,27.699%_93.766%,27.699%_93.766%,26.2%_94.622%,24.662%_95.004%,23.143%_94.958%,21.706%_94.53%,20.409%_93.766%,19.314%_92.713%,18.48%_91.415%,17.969%_89.919%,17.841%_88.271%,18.156%_86.516%,24.789%_65.17%,24.789%_65.17%,24.986%_64.362%,25.082%_63.549%,25.079%_62.738%,24.98%_61.939%,24.789%_61.162%,24.507%_60.416%,24.138%_59.709%,23.685%_59.052%,23.15%_58.452%,22.536%_57.92%,5.172%_44.727%,5.172%_44.727%,3.931%_43.502%,3.108%_42.089%,2.681%_40.565%,2.626%_39.003%,2.92%_37.477%,3.539%_36.062%,4.462%_34.832%,5.665%_33.862%,7.124%_33.225%,8.817%_32.996%,30.28%_32.996%,30.28%_32.996%,31.075%_32.943%,31.845%_32.787%,32.582%_32.533%,33.277%_32.189%,33.925%_31.758%,34.517%_31.247%,35.045%_30.662%,35.503%_30.008%,35.883%_29.29%,36.177%_28.516%,42.81%_7.169%_)]"
+                  ></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="testimonials-indicators-div container mx-auto pt-2">
+        <div
+          class="t-indicators flex items-center justify-center mx-auto my-0 gap-2.5"
+          id="t-indicators"
+        ></div>
+      </div> -->
+    </section>
+
+    <section id="buy-now" class="bg-[#121212]">
+      <div
+        class="py-5 px-[3%] sm:px-[5%] rounded-xl container mx-auto flex justify-center items-center gap-6 flex-col"
+      >
+        <div class="container mx-auto py-4 sm:py-8 px-[3%] sm:px-[5%]">
+          <div
+            class="header-bottom flex flex-col gap-[5px] items-center w-full"
+          >
+            <h1
+              class="text-[#FFFFFF] text-['Poppins'] text-xs font-bold text-center"
+            >
+              Get Instant Access Now!!!
+            </h1>
+            <h2
+              class="line-through text-[#FFFFFF] text-['Poppins'] text-sm md:text-base font-bold text-center"
+            >
+              Regular Price: $17
+            </h2>
+
+            <div
+            class="bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] w-full max-w-[400px] rounded-full"
+          >
+            <a
+              href="./error404.html"
+              class="flex flex-col items-center gap-1 p-2 w-full"
+            >
+              <p
+                class="antialiased px-2 capitalize font-[Poppins] text-sm md:text-base font-black text-center text-[#FFFFFF]"
+              >
+                Click Here Now to Get Started
+              </p>
+              <p
+                class="antialiased px-2 capitalize font-[Poppins] text-center text-xs md:text-sm font-medium text-[#FFFFFF]"
+              >
+                <span class="uppercase">hurry!</span> This offer expires soon.
+              </p>
+            </a>
+          </div>
+          <div
+            class="pt-4 flex flex-col [@media_(min-width:350px)]:flex-col-reverse gap-1 items-center justify-center h-full w-full"
+          >
+            <span
+              class="w-full max-w-[200px] max-h-[46.71px] flex justify-center"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-full"
+                src="./assets/images/payment-gateways.png"
+                alt="payment-gateways"
+              />
+            </span>
+            <span
+              class="flex flex-col [@media_(min-width:350px)]:flex-row gap-1 items-center justify-center"
+            >
+              <p
+                class="capitalize antialiased text-[#FFFFFF] font-light text-center text-[10px] sm:text-xs font-['Poppins']"
+              >
+                Powered by WarriorPlus.com
+              </p>
+            </span>
+          </div>
+          </div>
+
+          <div
+            id="countdown-timer"
+            class="countdown-timer flex gap-8 justify-center items-center"
+          >
+            <div
+              id="days-hours-count"
+              class="flex gap-2 justify-center items-center"
+            >
+              <span class="leading-none flex flex-col items-center">
+                <p
+                  id="days-left"
+                  class="days-left antialiased text-[#FFFFFF] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+                >
+                  0
+                </p>
+                <br />
+                <p
+                  class="capitalize font-[Poppins] font-normal text-sm antialiased text-[#FFFFFF]"
+                >
+                  Days
+                </p>
+              </span>
+
+              <p
+                class="capitalize font-['Inter'] font-semibold text-xl antialiased text-[#FFFFFF]"
+              >
+                :
+              </p>
+
+              <span class="leading-none flex flex-col items-center">
+                <p
+                  id="hours-left"
+                  class="hours-left antialiased text-[#FFFFFF] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+                >
+                  0
+                </p>
+                <br />
+                <p
+                  class="capitalizee font-[Poppins] font-normal text-sm antialiased text-[#FFFFFF]"
+                >
+                  Hours
+                </p>
+              </span>
+            </div>
+
+            <div
+              id="mins-secs-count"
+              class="flex gap-2 justify-center items-center"
+            >
+              <span class="leading-none flex flex-col items-center">
+                <p
+                  id="mins-left"
+                  class="mins-left antialiased text-[#FFFFFF] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+                >
+                  0
+                </p>
+                <br />
+                <p
+                  class="capitalize font-[Poppins] font-normal text-sm antialiased text-[#FFFFFF]"
+                >
+                  Mins
+                </p>
+              </span>
+
+              <p
+                class="capitalize font-['Inter'] font-semibold text-xl antialiased text-[#FFFFFF]"
+              >
+                :
+              </p>
+
+              <span class="leading-none flex flex-col items-center">
+                <p
+                  id="secs-left"
+                  class="secs-left antialiased text-[#FFFFFF] text-[Poppins] font-semibold text-base p-2 md:text-xl"
+                >
+                  0
+                </p>
+                <br />
+                <p
+                  class="capitalize font-[Poppins] font-normal text-sm antialiased text-[#FFFFFF]"
+                >
+                  Secs
+                </p>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-center gap-1">
+          <h2
+            class="antialiased font-['Space_Grotesk'] w-full max-w-[400px] sm:max-w-[500px] p-2 text-2xl font-bold capitalize text-center text-[#FFFFFF]"
+          >
+            Lorem ipsum dolor sit amet consectetur.
+          </h2>
+          <h2
+            class="antialiased font-['Bai_Jamjuree'] w-full max-w-[400px] sm:max-w-[500px] p-2 text-xs md:text-sm capitalize text-center text-[#ffffff] font-normal"
+          >
+            Lorem ipsum dolor sit amet consectetur.
+          </h2>
+        </div>
+
+        <div
+          class="w-full flex flex-col sm:flex-row gap-6 items-center justify-center"
+        >
+          <div
+            class="w-full h-full max-w-[400px] max-h-[400px] flex justify-center"
+          >
+            <img
+              class="rounded-xl w-auto h-auto max-w-full max-h-full"
+              src="./assets/images/excited-customer.png"
+              alt="picture"
+            />
+          </div>
+
+          <span class="w-full max-w-[600px] flex flex-col gap-4">
+            <h2
+              class="max-w-max py-2 px-5 pl-0 text-[#FFFFFF] font-medium font-['Space_Grotesk'] text-sm md:text-base lg:text-xl text-center sm:text-left self-center sm:self-start"
+            >
+              Don’t miss this amazing Product!
+            </h2>
+            <ul class="flex flex-col gap-2 px-4 list-outside list-disc">
+              <li
+                class="text-[#FFFFFF] font-['Space_Grotesk'] font-normal text-xs md:text-sm antialiased hyphens-auto text-left"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas. Ridiculus sed etiam consequat sagittis sit et neque. Id
+                vel commodo erat euismod sit tincidunt sit.
+              </li>
+              <li
+                class="text-[#FFFFFF] font-['Space_Grotesk'] font-normal text-xs md:text-sm antialiased hyphens-auto text-left"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </li>
+              <li
+                class="text-[#FFFFFF] font-['Space_Grotesk'] font-normal text-xs md:text-sm antialiased hyphens-auto text-left"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </li>
+            </ul>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#FFFFFF]">
+      <div
+        class="py-5 px-[3%] sm:px-[5%] container mx-auto w-full flex flex-col sm:flex-row-reverse gap-6 items-center justify-center"
+      >
+        <div
+          class="w-full h-full max-w-[300px] max-h-[400px] flex justify-center"
+        >
+          <img
+            class="rounded-xl w-auto h-auto max-w-full max-h-full"
+            src="./assets/images/software box.png"
+            alt="picture"
+          />
+        </div>
+
+        <span class="w-full max-w-[600px] flex flex-col gap-4">
+          <h2
+            class="max-w-max py-2 px-5 pl-0 text-[#000000] font-medium font-['Space_Grotesk'] text-sm md:text-base lg:text-xl text-center sm:text-left self-center sm:self-start"
+          >
+            Don't miss this amazing Product!
+          </h2>
+          <ul class="flex flex-col gap-2 px-4 list-outside list-disc">
+            <li
+              class="text-[#000000] font-['Space_Grotesk'] font-normal text-xs md:text-sm antialiased hyphens-auto text-left"
+            >
+              Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+              egestas. Ridiculus sed etiam consequat sagittis sit et neque. Id
+              vel commodo erat euismod sit tincidunt sit.
+            </li>
+            <li
+              class="text-[#000000] font-['Space_Grotesk'] font-normal text-xs md:text-sm antialiased hyphens-auto text-left"
+            >
+              Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+              egestas.
+            </li>
+            <li
+              class="text-[#000000] font-['Space_Grotesk'] font-normal text-xs md:text-sm antialiased hyphens-auto text-left"
+            >
+              Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+              egestas.
+            </li>
+          </ul>
+        </span>
+      </div>
+    </section>
+
+    <section
+      class="py-8 md:py-10 lg:py-12 before:bg-[url('./assets/images/testimonials-bg.png')] before:bg-no-repeat before:absolute before:-z-10 before:content-[''] relative bg-opacity-100 filter grayscale-0 bg-yellow-500 before:bg-cover before:bg-center before:bg-opacity-100 before:inset-0"
+    >
+      <div
+        class="container mx-auto my-0 px-[3%] sm:px-[5%] flex flex-col items-center gap-8 overflow-x-hidden rounded-[20px] max-w-[1150px]"
+      >
+        <h2
+          class="antialiased font-['Space_Grotesk'] w-full max-w-[400px] sm:max-w-[500px] text-2xl font-bold capitalize text-center text-[rgba(0,0,0,1)]"
+        >
+          You don’t need this skills anymore all you need is this app
+        </h2>
+
+        <div
+          class="w-full flex flex-wrap items-center justify-center sm:justify-around gap-4"
+        >
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="aspect-square left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 absolute h-[115%]"
+                src="./assets/images/entagled-circles.png"
+                alt="picture"
+              />
+
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#000000] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#121212] pt-5">
+      <div
+        class="py-5 sm:py-8 px-[3%] sm:px-[5%] rounded-xl container mx-auto flex justify-center items-center gap-6 flex-col"
+      >
+        <div class="flex flex-col items-center gap-2">
+          <h2
+            class="font-['Bai_Jamjuree'] capitalize text-[#FFFFFF] font-semibold antialiased text-center text-base md:text-xl lg:text-2xl xl:text-3xl"
+          >
+            You’re Just 3 Clicks Away
+          </h2>
+          <h3
+            class="font-['Bai_Jamjuree'] text-[#FFFFFF] font-semibold antialiased text-center text-sm md:text-base lg:text-xl"
+          >
+            Lorem ipsum dolor sit amet consectetur.
+          </h3>
+          <p
+            class="font-['Bai_Jamjuree'] text-[#F2C94C] font-semibold antialiased text-center text-xs md:text-sm lg:text-base"
+          >
+            It’s easy peasy!
+          </p>
+        </div>
+
+        <div
+          class="w-full h-full flex flex-col md:flex-row gap-8 justify-center items-center"
+        >
+          <div
+            class="relative w-full h-full max-w-[500px] flex flex-col [@media_(min-width:500px)]:flex-row justify-center items-center gap-8"
+          >
+            <div
+              class="z-10 w-full h-full aspect-square max-h-32 max-w-32 sm:max-h-52 sm:max-w-52 bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] border-[8px] border-yellow-700 [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+            >
+              <div
+                class="flex justify-center aspect-square items-center w-full h-full max-h-48 max-w-48 bg-white border-8 border-solid [border-image-source:linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+              >
+                <p class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-center text-[#ed5002] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >Step</span
+                  >
+                  <span
+                    class="text-center text-[#000000] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >01</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute hidden [@media_(min-width:500px)]:block w-full max-w-[50%] left-1/4 h-0 border-2 border-solid border-[#F2C94C]"
+            ></div>
+
+            <div
+              class="z-10 p-5 flex flex-col justify-center aspect-square items-center w-full h-full max-h-28 max-w-56 rounded-2xl bg-[#252525] border-2 border-solid border-[#F2C94C]"
+            >
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center text-[#FFF000] font-semibold text-base"
+              >
+                Step 1: Get Access
+              </p>
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center hyphens-auto text-white font-normal text-sm"
+              >
+                Lorem ipsum dolor sit amet consectetur.
+              </p>
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-white font-semibold text-sm md:text-base"
+            >
+              Step 1: Login
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-white font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Euismod bibendum sit
+              posuere dictum leo habitant maecenas. A feugiat mauris eget
+              faucibus enim morbi. At amet enim purus dolor sed purus integer
+              diam. Pellentesque morbi diam aliquam ac proin ut egestas.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="w-full h-full flex flex-col md:flex-row-reverse gap-8 justify-center items-center"
+        >
+          <div
+            class="relative w-full h-full max-w-[500px] flex flex-col [@media_(min-width:500px)]:flex-row-reverse justify-center items-center gap-8"
+          >
+            <div
+              class="z-10 w-full h-full aspect-square max-h-32 max-w-32 sm:max-h-52 sm:max-w-52 bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] border-[8px] border-yellow-700 [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+            >
+              <div
+                class="flex justify-center aspect-square items-center w-full h-full max-h-48 max-w-48 bg-white border-8 border-solid [border-image-source:linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+              >
+                <p class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-center text-[#ed5002] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >Step</span
+                  >
+                  <span
+                    class="text-center text-[#000000] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >02</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute hidden [@media_(min-width:500px)]:block w-full max-w-[50%] left-1/4 h-0 border-2 border-solid border-[#F2C94C]"
+            ></div>
+
+            <div
+              class="z-10 p-5 flex flex-col justify-center aspect-square items-center w-full h-full max-h-28 max-w-56 rounded-2xl bg-[#252525] border-2 border-solid border-[#F2C94C]"
+            >
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center text-[#FFF000] font-semibold text-base"
+              >
+                Step 2: Get Access
+              </p>
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center hyphens-auto text-white font-normal text-sm"
+              >
+                Lorem ipsum dolor sit amet consectetur.
+              </p>
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-white font-semibold text-sm md:text-base"
+            >
+              Step 2: Login
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-white font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Euismod bibendum sit
+              posuere dictum leo habitant maecenas. A feugiat mauris eget
+              faucibus enim morbi. At amet enim purus dolor sed purus integer
+              diam. Pellentesque morbi diam aliquam ac proin ut egestas.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="w-full h-full flex flex-col md:flex-row gap-8 justify-center items-center"
+        >
+          <div
+            class="relative w-full h-full max-w-[500px] flex flex-col [@media_(min-width:500px)]:flex-row justify-center items-center gap-8"
+          >
+            <div
+              class="z-10 w-full h-full aspect-square max-h-32 max-w-32 sm:max-h-52 sm:max-w-52 bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] border-[8px] border-yellow-700 [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+            >
+              <div
+                class="flex justify-center aspect-square items-center w-full h-full max-h-48 max-w-48 bg-white border-8 border-solid [border-image-source:linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [clip-path:polygon(_88.763%_22.68%,88.763%_22.68%,86.209%_19.761%,83.505%_16.955%,80.644%_14.294%,77.62%_11.808%,74.424%_9.527%,71.051%_7.482%,67.493%_5.704%,63.743%_4.222%,59.794%_3.068%,55.64%_2.271%,55.64%_2.271%,52.956%_1.903%,50.22%_1.562%,47.444%_1.258%,44.638%_0.999%,41.814%_0.796%,38.984%_0.657%,36.159%_0.592%,33.35%_0.611%,30.569%_0.723%,27.828%_0.936%,27.828%_0.936%,25.135%_1.262%,22.5%_1.71%,19.936%_2.289%,17.453%_3.01%,15.066%_3.883%,12.785%_4.916%,10.623%_6.121%,8.592%_7.506%,6.703%_9.081%,4.97%_10.858%,4.97%_10.858%,3.498%_12.758%,2.356%_14.713%,1.52%_16.717%,0.963%_18.765%,0.661%_20.854%,0.588%_22.977%,0.721%_25.13%,1.032%_27.308%,1.498%_29.507%,2.093%_31.722%,2.093%_31.722%,2.393%_32.713%,2.712%_33.707%,3.048%_34.704%,3.399%_35.704%,3.762%_36.706%,4.136%_37.709%,4.518%_38.714%,4.907%_39.719%,5.299%_40.725%,5.693%_41.73%,5.693%_41.73%,5.742%_41.854%,5.79%_41.977%,5.838%_42.101%,5.887%_42.224%,5.935%_42.348%,5.984%_42.471%,6.032%_42.595%,6.08%_42.718%,6.129%_42.841%,6.177%_42.965%,6.177%_42.965%,6.617%_44.094%,7.05%_45.222%,7.473%_46.348%,7.885%_47.471%,8.282%_48.591%,8.661%_49.709%,9.019%_50.823%,9.353%_51.933%,9.661%_53.038%,9.94%_54.14%,9.94%_54.14%,10.201%_55.308%,10.432%_56.496%,10.635%_57.704%,10.813%_58.928%,10.97%_60.167%,11.108%_61.421%,11.23%_62.685%,11.339%_63.96%,11.438%_65.242%,11.53%_66.531%,11.53%_66.531%,11.543%_66.72%,11.556%_66.909%,11.569%_67.098%,11.582%_67.286%,11.595%_67.475%,11.607%_67.664%,11.62%_67.854%,11.632%_68.043%,11.645%_68.232%,11.658%_68.421%,11.658%_68.421%,11.731%_69.524%,11.807%_70.627%,11.887%_71.728%,11.972%_72.826%,12.064%_73.92%,12.166%_75.008%,12.278%_76.089%,12.404%_77.161%,12.544%_78.223%,12.701%_79.274%,12.701%_79.274%,13.145%_81.69%,13.717%_84.03%,14.441%_86.278%,15.343%_88.415%,16.446%_90.424%,17.777%_92.286%,19.359%_93.984%,21.217%_95.5%,23.377%_96.817%,25.863%_97.917%,25.863%_97.917%,28.493%_98.719%,31.095%_99.182%,33.67%_99.332%,36.218%_99.193%,38.739%_98.791%,41.234%_98.152%,43.702%_97.3%,46.145%_96.261%,48.563%_95.061%,50.955%_93.723%,50.955%_93.723%,52.144%_93.01%,53.33%_92.27%,54.511%_91.507%,55.688%_90.724%,56.861%_89.924%,58.031%_89.11%,59.196%_88.286%,60.358%_87.453%,61.515%_86.615%,62.669%_85.776%,62.669%_85.776%,62.732%_85.73%,62.795%_85.684%,62.858%_85.638%,62.92%_85.592%,62.983%_85.547%,63.046%_85.501%,63.109%_85.455%,63.172%_85.409%,63.234%_85.364%,63.297%_85.318%,63.297%_85.318%,64.385%_84.525%,65.47%_83.737%,66.552%_82.956%,67.631%_82.185%,68.707%_81.426%,69.781%_80.681%,70.853%_79.953%,71.923%_79.244%,72.991%_78.556%,74.059%_77.892%,74.059%_77.892%,77.225%_75.949%,80.369%_73.963%,83.44%_71.909%,86.386%_69.764%,89.156%_67.504%,91.699%_65.105%,93.964%_62.544%,95.898%_59.797%,97.451%_56.84%,98.571%_53.65%,98.571%_53.65%,99.219%_50.346%,99.414%_47.062%,99.191%_43.809%,98.583%_40.596%,97.624%_37.432%,96.349%_34.326%,94.792%_31.289%,92.985%_28.329%,90.965%_25.456%,88.763%_22.68%_)]"
+              >
+                <p class="flex flex-col justify-center items-center">
+                  <span
+                    class="text-center text-[#ed5002] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >Step</span
+                  >
+                  <span
+                    class="text-center text-[#000000] font-[Poppins] font-bold antialiased text-xl lg:text-3xl xl:text-4xl uppercase"
+                    >03</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="absolute hidden [@media_(min-width:500px)]:block w-full max-w-[50%] left-1/4 h-0 border-2 border-solid border-[#F2C94C]"
+            ></div>
+
+            <div
+              class="z-10 p-5 flex flex-col justify-center aspect-square items-center w-full h-full max-h-28 max-w-56 rounded-2xl bg-[#252525] border-2 border-solid border-[#F2C94C]"
+            >
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center text-[#FFF000] font-semibold text-base"
+              >
+                Step 3: Get Access
+              </p>
+              <p
+                class="font-['Bai_Jamjuree'] antialiased text-center hyphens-auto text-white font-normal text-sm"
+              >
+                Lorem ipsum dolor sit amet consectetur.
+              </p>
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-left text-white font-semibold text-sm md:text-base"
+            >
+              Step 3: Login
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-white font-normal text-xs md:text-sm"
+            >
+              Lorem ipsum dolor sit amet consectetur. Euismod bibendum sit
+              posuere dictum leo habitant maecenas. A feugiat mauris eget
+              faucibus enim morbi. At amet enim purus dolor sed purus integer
+              diam. Pellentesque morbi diam aliquam ac proin ut egestas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#FAFCFE]">
+      <div
+        class="container mx-auto relative py-10 sm:py-20 px-[3%] sm:px-[5%] max-w-[1200px] flex flex-col gap-4 items-center"
+      >
+        <h2
+          class="antialiased font-['Bai_Jamjuree'] w-full max-w-[400px] sm:max-w-[500px] text-2xl font-bold capitalize text-center text-[rgba(0,0,0,1)]"
+        >
+          Lorem ipsum dolor sit amet consectetur. Nunc purus orci sed ultricies
+          egestas nisi in pharetra.
+        </h2>
+        <div
+          class="z-10 relative mt-10 sm:mt-20 sm:ml-[15%] flex gap-6 sm:gap-0 flex-col sm:flex-row items-center w-full sm:w-[70%] max-w-[700px] p-4 sm:p-8 rounded-2xl bg-[linear-gradient(180deg,_#3F3F3F_0%,_#000000_100%)]"
+        >
+          <div
+            class="hidden sm:flex justify-center w-full h-full max-h-[200px] md:max-h-[300px] max-w-[200px] md:max-w-[400px] absolute -top-[10%] md:-top-[85px] -left-[10%]"
+          >
+            <img
+              class="w-full h-auto max-w-full max-h-full"
+              src="./assets/images/abs-top.png"
+              alt="icon"
+            />
+          </div>
+
+          <div
+            class="flex justify-center w-full h-full max-w-[100px] max-h-[100px] sm:max-h-[50%] sm:max-w-[50%] sm:absolute sm:bottom-10 sm:-left-[30%]"
+          >
+            <img
+              class="w-full h-auto max-w-full max-h-full"
+              src="./assets/images/box.png"
+              alt="item-icon"
+            />
+          </div>
+
+          <ul
+            class="flex flex-col gap-6 sm:px-4 sm:pl-[20%] sm:pt-[20%] list-none"
+          >
+            <li class="flex gap-2">
+              <div
+                class="hidden sm:flex justify-center h-5 w-5 sm:h-9 sm:w-9 aspect-square"
+              >
+                <img
+                  class="w-full h-full"
+                  src="./assets/images/list-bg-img.svg"
+                  alt="list-style-icon"
+                />
+              </div>
+              <div>
+                <h3
+                  class="text-[#FFFFFF] font-['Lexend_Deca'] font-black text-xs md:text-sm antialiased hyphens-auto text-center sm:text-left"
+                >
+                  100+ Well-Crafted And Categorized AI Templates
+                </h3>
+                <p
+                  class="text-[#d3d1d1] pt-1 font-['Lexend_Deca'] font-light text-xs md:text-sm antialiased hyphens-auto text-left"
+                >
+                  Allow AI to create your website by giving it a short
+                  description or entering any keyword that best describes what
+                  you want. Or choose from our existing templates from any of
+                  the categories you want. You can also modify your website to
+                  fit your taste.
+                </p>
+              </div>
+            </li>
+
+            <li class="flex gap-2">
+              <div
+                class="hidden sm:flex justify-center h-5 w-5 sm:h-9 sm:w-9 aspect-square"
+              >
+                <img
+                  class="w-full h-full"
+                  src="./assets/images/list-bg-img.svg"
+                  alt="list-style-icon"
+                />
+              </div>
+              <div>
+                <h3
+                  class="text-[#FFFFFF] font-['Lexend_Deca'] font-black text-xs md:text-sm antialiased hyphens-auto text-center sm:text-left"
+                >
+                  Built-in SEO Tools To Help Rank Your Webpage
+                </h3>
+                <p
+                  class="text-[#d3d1d1] pt-1 font-['Lexend_Deca'] font-light text-xs md:text-sm antialiased hyphens-auto text-left"
+                >
+                  Our software has embedded in it various SEO tools and
+                  recommendations to help rank your website's top of every
+                  search by providing Keyword recommendations, accessibility
+                  evaluators, meta descriptions etc. In return, it increases the
+                  traffic flow to your websites and increases your earnings.
+                </p>
+              </div>
+            </li>
+
+            <li class="flex gap-2">
+              <div
+                class="hidden sm:flex justify-center h-5 w-5 sm:h-9 sm:w-9 aspect-square"
+              >
+                <img
+                  class="w-full h-full"
+                  src="./assets/images/list-bg-img.svg"
+                  alt="list-style-icon"
+                />
+              </div>
+              <div>
+                <h3
+                  class="text-[#FFFFFF] font-['Lexend_Deca'] font-black text-xs md:text-sm antialiased hyphens-auto text-center sm:text-left"
+                >
+                  Earn from Multiple features on your Websites
+                </h3>
+                <p
+                  class="text-[#d3d1d1] pt-1 font-['Lexend_Deca'] font-light text-xs md:text-sm antialiased hyphens-auto text-left"
+                >
+                  Aside from taking your business online by building E-commerce
+                  websites; you can run ads and earn more income by promoting
+                  brands and products to your customers. 
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-8 md:py-10 lg:py-12 relative bg-[#121212]">
+      <div
+        class="container mx-auto my-0 px-[3%] sm:px-[5%] flex flex-col items-center gap-8 overflow-x-hidden rounded-[20px] max-w-[1150px]"
+      >
+        <div class="flex flex-col gap-2">
+          <h2
+            class="antialiased font-['Space_Grotesk'] w-full max-w-[400px] sm:max-w-[500px] text-2xl font-bold capitalize text-center text-[#FFFFFF]"
+          >
+            Lorem ipsum dolor sit amet consectetur. Nunc purus orci sed
+            ultricies
+          </h2>
+          <h2
+            class="antialiased font-['Bai_Jamjuree'] w-full max-w-[400px] sm:max-w-[500px] p-2 text-xs md:text-sm capitalize text-center text-[#ffffff] font-normal"
+          >
+            Lorem ipsum dolor sit amet consectetur.
+          </h2>
+        </div>
+
+        <div
+          class="w-full flex flex-wrap items-center justify-center sm:justify-around gap-4"
+        >
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+
+          <div
+            class="w-full max-w-[220px] flex flex-col gap-4 items-center justify-center mt-8"
+          >
+            <div
+              class="relative w-full h-full max-w-full max-h-[200px] flex justify-center bg-[#ffffff] rounded-lg"
+            >
+              <img
+                class="w-auto h-auto max-w-full max-h-[90%] rounded-lg"
+                src="./assets/images/rectangle-bg.png"
+                alt="picture"
+              />
+            </div>
+
+            <span class="w-full max-w-[600px] flex flex-col px-5">
+              <p
+                class="text-[#FFFFFF] font-['Bai_Jamjuree'] font-semibold text-xs md:text-sm antialiased hyphens-auto text-center"
+              >
+                Lorem ipsum dolor sit amet consectetur. Dui ac pharetra lacus
+                egestas.
+              </p>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#FFFFFF] py-5">
+      <div
+        class="py-5 sm:py-8 px-[3%] sm:px-[5%] rounded-xl container mx-auto flex justify-center items-center gap-6 flex-col"
+      >
+        <div class="flex flex-col items-center gap-2">
+          <h2
+            class="font-['Bai_Jamjuree'] capitalize text-[#000000] font-semibold antialiased text-center text-base md:text-xl lg:text-2xl xl:text-3xl"
+          >
+            BONUSES
+          </h2>
+          <h3
+            class="font-['Bai_Jamjuree'] text-[#000000] w-full max-w-[500px] font-semibold antialiased text-center text-sm md:text-base lg:text-xl"
+          >
+            ipsum dolor sit amet consectetur. Nunc purus orci sed ultricies
+          </h3>
+          <p
+            class="font-['Bai_Jamjuree'] text-[#000000] font-semibold antialiased text-center text-xs md:text-sm lg:text-base"
+          >
+            Lorem ipsum dolor sit amet consectetur
+          </p>
+        </div>
+
+        <div
+          class="w-full flex flex-col md:flex-row p-5 sm:p-10 gap-8 justify-center items-center bg-[radial-gradient(88.5%_376.85%_at_94.65%_13.81%,_#191919_0%,_#000000_100%)] rounded-2xl"
+        >
+          <div
+            class="flex flex-col [@media_(min-width:500px)]:flex-row justify-center gap-8"
+          >
+            <div
+              class="flex justify-center w-full h-full max-h-[500px] max-w-[350px]"
+            >
+              <img
+                class="w-full h-auto max-w-full max-h-full"
+                src="./assets/images/bonus box.png"
+                alt="payment-gateways"
+              />
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-center text-[#EBC43A] font-bold text-sm md:text-base"
+            >
+              Forem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-[#FFFFFF] font-normal text-xs md:text-sm"
+            >
+              Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis. Class
+              aptent taciti sociosqu ad litora torquent per conubia nostra, per
+              inceptos himenaeos. Curabitur tempus urna at turpis condimentum
+              lobortis.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="w-full flex flex-col md:flex-row-reverse p-5 sm:p-10 gap-8 justify-center items-center bg-[radial-gradient(88.5%_376.85%_at_94.65%_13.81%,_#191919_0%,_#000000_100%)] rounded-2xl"
+        >
+          <div
+            class="flex flex-col [@media_(min-width:500px)]:flex-row justify-center gap-8"
+          >
+            <div
+              class="flex justify-center w-full h-full max-h-[500px] max-w-[350px]"
+            >
+              <img
+                class="w-full h-auto max-w-full max-h-full"
+                src="./assets/images/bonus box.png"
+                alt="payment-gateways"
+              />
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-center text-[#EBC43A] font-bold text-sm md:text-base"
+            >
+              Forem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-[#FFFFFF] font-normal text-xs md:text-sm"
+            >
+              Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis. Class
+              aptent taciti sociosqu ad litora torquent per conubia nostra, per
+              inceptos himenaeos. Curabitur tempus urna at turpis condimentum
+              lobortis.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="w-full flex flex-col md:flex-row p-5 sm:p-10 gap-8 justify-center items-center bg-[radial-gradient(88.5%_376.85%_at_94.65%_13.81%,_#191919_0%,_#000000_100%)] rounded-2xl"
+        >
+          <div
+            class="flex flex-col [@media_(min-width:500px)]:flex-row justify-center gap-8"
+          >
+            <div
+              class="flex justify-center w-full h-full max-h-[500px] max-w-[350px]"
+            >
+              <img
+                class="w-full h-auto max-w-full max-h-full"
+                src="./assets/images/bonus box.png"
+                alt="payment-gateways"
+              />
+            </div>
+          </div>
+          <div
+            class="z-10 flex flex-col justify-center items-center w-full max-w-[500px] rounded-2xl"
+          >
+            <p
+              class="font-['Mulish'] antialiased text-center text-[#EBC43A] font-bold text-sm md:text-base"
+            >
+              Forem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+            <p
+              class="font-['Mulish'] antialiased text-center hyphens-auto md:text-justify text-[#FFFFFF] font-normal text-xs md:text-sm"
+            >
+              Corem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+              vulputate libero et velit interdum, ac aliquet odio mattis. Class
+              aptent taciti sociosqu ad litora torquent per conubia nostra, per
+              inceptos himenaeos. Curabitur tempus urna at turpis condimentum
+              lobortis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#121212] py-10 overflow-hidden">
+      <div
+        class="py-5 sm:py-12 px-[3%] sm:px-[5%] rounded-xl container mx-auto flex justify-center items-center gap-6 flex-col"
+      >
+        <div
+          class="relative w-full max-w-[700px] flex flex-col px-5 py-10 gap-6 sm:gap-0 justify-center items-center bg-[radial-gradient(50%_50%_at_50%_50%,_#65B741_0%,_#4A882E_100%)] rounded-2xl"
+        >
+          <div
+            class="flex flex-col items-center sm:flex-row full sm:w-1/2 lg:w-3/4 sm:-translate-x-[6.25%] sm:-translate-y-3/4 gap-0"
+          >
+            <div
+              class="w-[100px] sm:w-1/4 sm:scale-[135%] lg:scale-110 translate-y-3 sm:translate-y-0 sm:translate-x-1/2 aspect-square z-20 rounded-full bg-[linear-gradient(179.72deg,_#F7F161_-0.45%,_#C49749_30.34%)]"
+            >
+              <div
+                class="w-full scale-90 aspect-square z-20 rounded-full bg-[#4C4C4C]"
+              >
+                <div
+                  class="w-full flex flex-col items-center justify-around scale-90 aspect-square z-20 rounded-full bg-[url('./assets/images/inner-circle.png')] bg-cover bg-no-repeat filter grayscale-0"
+                >
+                  <img
+                    class="w-[40px] h-[13.77px]"
+                    src="./assets/images/top star.png"
+                    alt="payment-gateways"
+                  />
+                  <p
+                    class="uppercase text-center justify-evenly flex flex-col text-[#FFFFFF] font-bold text-sm sm:text-sm md:text-xl lg:text-4xl"
+                  >
+                    <span>30</span> <span>Days</span>
+                  </p>
+                  <img
+                    class="w-[40px] h-[13.77px]"
+                    src="./assets/images/bottom star.png"
+                    alt="payment-gateways"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="w-full sm:w-3/4 bg-[#333333] flex justify-end [clip-path:polygon(_99.884%_27.958%,99.884%_99.726%,0.126%_99.726%,0.126%_0.011%,91.164%_0.011%,91.164%_0.011%,92.579%_0.377%,93.921%_1.436%,95.172%_3.13%,96.314%_5.403%,97.33%_8.196%,98.202%_11.453%,98.911%_15.115%,99.439%_19.125%,99.77%_23.425%,99.884%_27.958%_)]"
+            >
+              <p
+                class="uppercase self-end text-center text-[#FFFFFF] font-['mulish'] p-4 font-bold text-sm sm:text-xl md:text-2xl lg:text-4xl"
+              >
+                money back <br class="hidden sm:block" />
+                <span class="text-[#abd64d]">guaranteed</span>
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="absolute -bottom-0 right-0 translate-x-1/4 translate-y-1/2 flex justify-center w-full aspect-square max-w-[20%]"
+          >
+            <img
+              class="w-full h-auto max-w-full max-h-full"
+              src="./assets/images/wepik-export-mgb.svg"
+              alt="payment-gateways"
+            />
+          </div>
+
+          <p
+            class="font-['Mulish'] antialiased text-center hyphens-auto text-[#FFFFFF] font-normal text-xs md:text-sm"
+          >
+            Lorem ipsum dolor sit amet consectetur. Quis elementum et leo vel
+            elit tempus ullamcorper. Felis orci a turpis pellentesque velit
+            mattis in nulla risus. Id turpis nullam tortor tellus varius
+            porttitor platea risus. Quis odio nulla mauris dolor.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-8 md:py-10 lg:py-12 relative bg-[#151100]">
+      <div
+        class="container mx-auto my-0 px-[3%] sm:px-[5%] flex flex-col items-center gap-4 overflow-x-hidden rounded-[20px] max-w-[1150px]"
+      >
+        <h2
+          class="antialiased font-['Space_Grotesk'] w-full max-w-[500px] sm:max-w-[700px] text-base md:text-2xl font-bold capitalize text-center text-[#FFFFFF]"
+        >
+          Lorem ipsum dolor sit amet consectetur. Eget facilisis nibh eu rutrum
+          sociis interdum diam sed.
+        </h2>
+        <h3
+          class="antialiased font-['Bai_Jamjuree'] w-full max-w-[400px] sm:max-w-[500px] p-2 text-xs md:text-sm text-center text-[#ffffff] font-normal"
+        >
+          Dictum ac posuere pulvinar sit. Sagittis sit massa pulvinar nullam at.
+          Non at aliquam molestie erat tincidunt at pulvinar amet massa.
+        </h3>
+      </div>
+    </section>
+
+    <section
+      id="faq-container"
+      class="bg-[url('./assets/images/faq-bg-img.png')] bg-cover bg-no-repeat filter grayscale-0"
+    >
+      <div
+        class="faq-container container mx-auto flex flex-col items-center justify-between gap-4 py-4 sm:py-10 px-[3%] sm:px-[5%]"
+      >
+        <div class="flex flex-col items-center gap-1">
+          <h2
+            class="font-['Mulish'] text-sm sm:text-base md:text-xl lg:text-2xl font-bold text-center capitalize"
+          >
+            Frequently asked questions
+          </h2>
+          <h3
+            class="font-['Mulish'] text-xs sm:text-sm font-medium text-center capitalize"
+          >
+            Answers to Your Common Inquiries About Wivali
+          </h3>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign0"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-center text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              What are the key features of Wivali?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer0"
+          >
+            Wivali offers high performance and seamless integration with
+            third-party tools, ensuring fast and efficient web applications. Its
+            user-friendly interface allows easy setup and management, even for
+            non-technical users. Wivali is highly scalable and customizable,
+            making it suitable for growing businesses with unique needs.
+            Additionally, it provides robust security and real-time analytics
+            for informed decision-making and data protection.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign1"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              Do you offer domain registration?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer1"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign2"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              Is web hosting included?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer2"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign3"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              How do I get my site to rank higher in search engines?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer3"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign4"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              Can I sell products through my site?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer4"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign5"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              Can I change from monthly to yearly?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer5"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign6"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              Who owns the content and data for my website?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer6"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+
+        <div
+          class="faq flex gap-2 flex-col w-full max-w-[1200px] justify-between pb-2 border-b border-solid border-b-[#dee0dd]"
+        >
+          <div
+            class="question flex gap-4 justify-start items-center cursor-pointer"
+          >
+            <p
+              id="sign7"
+              class="font-['Mulish'] bolder-sign font-bold text-[#CFBE3D] text-2xl p-0 m-0"
+            >
+              +
+            </p>
+            <h3
+              class="font-['Mulish'] text-[#1D242D] font-bold text-sm md:text-base"
+            >
+              Do you offer customer support?
+            </h3>
+          </div>
+          <div
+            class="answer hidden text-justify hyphens-auto p-2 pl-6 rounded-[10px] mb-0 text-[#828282] font-['Mulish'] text-xs lg:text-sm"
+            id="answer7"
+          >
+            Answer to the question goes here.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-8 md:py-10 lg:py-12 relative bg-[#CFBE3D]">
+      <div
+        class="container mx-auto my-0 px-[3%] sm:px-[5%] flex flex-col items-center gap-1 overflow-x-hidden rounded-[20px] max-w-[1150px]"
+      >
+        <a
+          href="./index.html"
+          class="w-[50px] h-[25.05px] p-2 box-content sm:self-start"
+        >
+          <img
+            class="w-full h-full"
+            src="./assets/images/logo-footer.svg"
+            alt="logo"
+          />
+        </a>
+        <h2
+          class="antialiased font-['Bai_Jamjuree'] p-2 text-xs md:text-sm sm:self-start text-center text-[#000000] font-bold"
+        >
+          Terms of Use Agreement
+        </h2>
+
+        <div class="flex flex-col w-full gap-0">
+          <p
+            class="antialiased font-['Lexend_Deca'] hyphens-auto p-2 text-xs md:text-sm text-left text-[#000000] font-light"
+          >
+            Lorem ipsum dolor sit amet consectetur. Vestibulum nibh vestibulum
+            etiam in tellus nibh. Non leo eu aliquet nulla mattis venenatis elit
+            fermentum amet. Tortor semper vitae nam donec tellus et nunc nec.
+            Eget sed magna congue nisi mauris sit et turpis mi. Sagittis massa
+            varius tristique ac tortor enim. Et tincidunt eget vel a commodo
+            integer adipiscing. Senectus accumsan dui nec accumsan mus ipsum
+            cursus tellus suspendisse.
+          </p>
+          <p
+            class="antialiased font-['Lexend_Deca'] hyphens-auto p-2 text-xs md:text-sm text-left text-[#000000] font-light"
+          >
+            Vestibulum ut enim vel massa. Eget odio convallis sollicitudin
+            volutpat et lorem tellus hendrerit. Eget cras dapibus pellentesque
+            eget diam. Tristique sit feugiat faucibus nulla quisque lacus mollis
+            turpis. Porttitor eleifend lorem dolor amet faucibus ultrices.
+          </p>
+          <p
+            class="antialiased font-['Lexend_Deca'] hyphens-auto p-2 text-xs md:text-sm text-left text-[#000000] font-light"
+          >
+            Iaculis a elit neque urna iaculis diam volutpat venenatis elementum.
+            Eget in nec in nulla a elit mattis interdum. Lacus quis risus dictum
+            sit ornare fames euismod egestas risus. Cras sit interdum ut tempor
+            integer cursus arcu egestas. Diam urna ut orci commodo purus.
+            Egestas mattis aliquet porta feugiat gravida urna viverra nulla.
+            Pulvinar velit neque est quisque arcu elementum. Suscipit mauris
+            gravida varius accumsan. Mauris nunc semper sagittis auctor posuere.
+            Lacus in volutpat tempus integer pharetra pellentesque. Senectus
+            tempor sed volutpat tristique. Augue quam lectus amet sagittis massa
+            sed enim. Enim risus risus in viverra nunc sollicitudin morbi.
+          </p>
+          <p
+            class="antialiased font-['Lexend_Deca'] hyphens-auto p-2 text-xs md:text-sm text-left text-[#000000] font-light"
+          >
+            In cursus platea tellus ultricies integer ut bibendum. Purus ut
+            ullamcorper vestibulum bibendum eu habitant ultrices sit tempus. Sit
+            id facilisi nibh rutrum in sit. Ullamcorper posuere dictum sit
+            cursus. Non suspendisse aliquam tortor neque vitae augue tincidunt
+            netus porttitor. Quisque rhoncus est tempor vitae id tristique
+            dolor.
+          </p>
+          <p
+            class="antialiased font-['Lexend_Deca'] hyphens-auto p-2 text-xs md:text-sm text-left text-[#000000] font-light"
+          >
+            Enim lectus iaculis feugiat aliquet neque aliquam natoque egestas
+            sed. Malesuada faucibus vel dictum sollicitudin faucibus. Tellus
+            neque porttitor auctor mauris fringilla id amet ut. Egestas odio
+            felis aliquam semper. In non et libero ut amet mauris. Ac auctor
+            risus massa tincidunt ut orci. Ipsum laoreet pharetra semper id. Ut
+            eget sollicitudin ullamcorper dignissim a a non imperdiet vulputate.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <script src="./assets/index.js"></script>
+    <script>
+      const startTimer = async (duration, display) => {
+        let timer = duration;
+        const {
+          timerContainer,
+          daysLeft,
+          hoursLeft,
+          minutesLeft,
+          secondsLeft,
+        } = display;
+
+        const countdownInterval = setInterval(() => {
+          // Calculate days, hours, minutes, and seconds
+          const days = Math.floor(timer / (60 * 60 * 24));
+          const hours = Math.floor((timer % (60 * 60 * 24)) / (60 * 60));
+          const minutes = Math.floor((timer % (60 * 60)) / 60);
+          const seconds = timer % 60;
+
+          // Format each unit with leading zeros if necessary
+          const formattedDays = String(days).padStart(2, "0");
+          const formattedHours = String(hours).padStart(2, "0");
+          const formattedMinutes = String(minutes).padStart(2, "0");
+          const formattedSeconds = String(seconds).padStart(2, "0");
+
+          // console.log(daysLeft);
+          // Update the display with the correct format
+          Array.from(daysLeft).forEach((element) => {
+            element.textContent = formattedDays;
+          });
+          Array.from(hoursLeft).forEach((element) => {
+            element.textContent = formattedHours;
+          });
+          Array.from(minutesLeft).forEach((element) => {
+            element.textContent = formattedMinutes;
+          });
+          Array.from(secondsLeft).forEach((element) => {
+            element.textContent = formattedSeconds;
+          });
+
+          // Store the remaining time in sessionStorage
+          sessionStorage.setItem("timer", timer);
+
+          // Clear the interval if the timer reaches zero
+          if (--timer < 0) {
+            clearInterval(countdownInterval);
+            timerContainer.textContent = "Time's up!";
+            // sessionStorage.removeItem("timer");
+          }
+        }, 1000);
+      };
+
+      // Helper function to calculate the remaining time
+      const calculateRemainingTime = (totalSeconds) => {
+        const storedTime = sessionStorage.getItem("timer");
+        if (storedTime) {
+          // Use the remaining time from sessionStorage
+          return parseInt(storedTime, 10);
+        } else {
+          // Start with the full duration
+          return totalSeconds;
+        }
+      };
+
+      // Start the timer when the DOM is loaded
+      document.addEventListener("DOMContentLoaded", () => {
+        const countdownDisplay = {
+          timerContainer: document.querySelectorAll(".countdown-timer"),
+          daysLeft: document.querySelectorAll(".days-left"),
+          hoursLeft: document.querySelectorAll(".hours-left"),
+          minutesLeft: document.querySelectorAll(".mins-left"),
+          secondsLeft: document.querySelectorAll(".secs-left"),
+        };
+
+        const totalSeconds = 5 * 24 * 60 * 60; // 5 days in seconds (or any duration)
+
+        // Calculate the remaining time
+        const remainingTime = calculateRemainingTime(totalSeconds);
+
+        // Start the timer with the remaining time
+        startTimer(remainingTime, countdownDisplay);
+      });
+    </script>
+  </body>
+</html>
