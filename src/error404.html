@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Error404 Page</title>
+    <link
+      rel="icon"
+      href="./assets/images/logo-without-name.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kumbh+Sans:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <style></style>
+  <body>
+    <section
+      id="header"
+      class="z-20 bg-[#ffffff] [animation-fill-mode:forwards] fixed inset-x-0"
+    >
+      <div
+        class="header container mx-auto flex flex-row gap-10 items-center justify-between h-[76px] px-[5%] py-0"
+      >
+        <a href="./index.html" class="logo-brand-name flex items-center">
+          <img
+            class="w-5 h-[14.15px] sm:w-[35px] sm:h-[24.77px]"
+            src="./assets/images/logo-without-name.svg"
+            alt="logo"
+          />
+        </a>
+
+        <a onclick="adjustScreen(event)"
+          class="bg-[linear-gradient(94.93deg,_#F91000_0%,_#DCA505_86.13%)] [box-shadow:4px_4px_0px_0px_#00000040] w-full max-w-max capitalize rounded-full px-5 py-1 text-[#FFFFFF] font-['Mulish'] antialiased text-xs sm:text-sm font-bold leading-normal text-center sm:text-left"
+          href="./index.html#buy-now"
+          >buy now</a
+        >
+      </div>
+    </section>
+
+    <section
+      id="error404"
+      class="h-screen flex flex-col items-center justify-center"
+    >
+      <div
+        class="error404 pt-[80px] pb-[20px] flex flex-col justify-center w-full h-full max-w-[540px] max-h-[540px]"
+      >
+        <img
+          class="w-auto h-auto max-w-full max-h-full"
+          src="./assets/images/error404-photo.png"
+          alt="error404-photo"
+        />
+        <a
+          class="p-2 no-underline text-[rgba(51,_51,_51,_1)] font-['Kumbh_Sans'] text-sm md:text-base font-normal leading-normal text-center whitespace-nowrap flex justify-center items-center"
+          href="./index.html"
+          ><img
+            class="w-[14px] h-[11.19px] md:w-[18.41px] md:h-[14.71px]"
+            src="./assets/images/back-vector.png"
+            alt="back-to-home-sign"
+          />Return to home</a
+        >
+      </div>
+    </section>
+
+    <script src="./assets/index.js"></script>
+  </body>
+</html>
